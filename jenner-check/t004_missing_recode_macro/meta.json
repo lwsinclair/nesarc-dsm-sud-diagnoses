@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_missing_recode_macro",
+  "source_file": "create_dsm_diag.sas",
+  "source_blob_sha": "fad5416be2c210461ef9ea6d80100c46be9703d7",
+  "source_commit": "51d759c9d542a0d22274cc0f865f0e7ec08814e1",
+  "tier": "real_data",
+  "notes": "%missing array-recode macro (verbatim from create_dsm_diag.sas) mapping survey 2->0/9->./1->1 across a variable list; run over a 6-row mock of raw NESARC-coded responses."
+}

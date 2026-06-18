@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_surveyfreq_prevalence",
+  "source_file": "sud_prevalence.sas",
+  "source_blob_sha": "c1b1dbe38d9bd5fd8b956fb65eedb2e61e1aad3f",
+  "source_commit": "51d759c9d542a0d22274cc0f865f0e7ec08814e1",
+  "tier": "real_data",
+  "notes": "PROC SURVEYFREQ with STRATA/CLUSTER/WEIGHT (the current DSM-IV dependence prevalence call from sud_prevalence.sas, trimmed TABLES list) over a 20-row mock complex-survey dataset."
+}
